@@ -1,9 +1,9 @@
 # 🧺 Valient Laundry — Smart Pickup &amp; Delivery Logistics System
 
 &gt; **Course**: Information Systems Project Management &amp; DevOps (ISAPMD)  
-&gt; **Project Path**: Path A — Real Client Case Study  
+&gt; **Project Path**: Path A — Real Case   
 &gt; **Client**: Valient Laundry (Jababeka Area)  
-&gt; **Team**: Group 6 (Ps, Ben, Sam)
+&gt; **Team**: Group 8 (PS, Ben, Sam)
 
 ---
 
